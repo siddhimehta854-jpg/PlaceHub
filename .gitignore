@@ -1,0 +1,10 @@
+# Local app state (Freebuff / desktop database)
+.freebuff/
+
+# Preview / server logs
+*.log
+*.pid
+
+# OS junk
+.DS_Store
+Thumbs.db
